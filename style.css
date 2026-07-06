@@ -1,0 +1,50 @@
+body{
+       
+        background-color: rgb(46, 16, 74);
+        text-align: center;
+        justify-content: center;
+        margin-top: 10px;
+        background-attachment: fixed;
+        align-items: center;
+        display: flex;
+        font-family : comic sans ms, sans-serif;
+        
+    }    
+    .container{
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #c0bebe;
+        box-shadow: 0 0 100px rgb(41, 202, 52);
+        text-align: center;
+        justify-content: center;
+        border-radius: 25px;
+        padding-top: 50px;
+    }
+    
+    .game input{
+        padding:10px  ;
+        border-radius: 8px;
+
+    }
+    .game button{
+        padding: 10px;
+        border-radius: 10px;
+        gap: 10px;
+        background-color: rgb(161, 168, 59);
+        cursor: pointer;
+        margin-left: 15px;
+        
+
+    }
+    .game button:hover{
+        transition: 1.5ms;
+        background-color: white;
+    }
+    .container h2{
+        margin: 30px;
+    }
+    .container .att{
+        align-items: baseline;
+        justify-content: baseline;
+    }
